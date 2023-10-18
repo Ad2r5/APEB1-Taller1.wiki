@@ -29,6 +29,13 @@ _-Finalizamos el proceso de instalación del lenguaje de programación de alto n
 
 -Instalamos el IDE:
 
+![bbb](https://github.com/Ad2r5/APEB1-Taller1/blob/main/bbb.jpg?raw=true)
+
+-Pulsamos en Finalizar:
+
+
+
+
 
 
 
