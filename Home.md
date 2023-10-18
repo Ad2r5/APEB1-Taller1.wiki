@@ -1,3 +1,4 @@
+
 #  MI PRIMER PROJECTO_
 _DATOS:_``
 _Asignatura: Introducción a la programación _
@@ -32,6 +33,12 @@ _-Finalizamos el proceso de instalación del lenguaje de programación de alto n
 ![bbb](https://github.com/Ad2r5/APEB1-Taller1/blob/main/bbb.jpg?raw=true)
 
 -Pulsamos en Finalizar:
+
+![ddd0](https://github.com/Ad2r5/APEB1-Taller1/blob/main/ddd0.jpg?raw=true)
+
+-Procedemos abrir el programa y hacer el ejercicio:
+
+
 
 
 
