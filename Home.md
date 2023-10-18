@@ -23,6 +23,12 @@ _-Finalizamos el proceso de instalación del lenguaje de programación de alto n
 
 -Abrimos el enlace del IDE:[https://netbeans.apache.org/download/index.htmlLinks to an external site.](https://netbeans.apache.org/download/index.html)
 
+![555](https://github.com/Ad2r5/APEB1-Taller1/blob/main/555.jpg?raw=true)
+
+-Descargamos el IDE del Link:[Apache-NetBeans-19-bin-windows-x64.exe](https://www.apache.org/dyn/closer.cgi/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe) ([SHA-512](https://downloads.apache.org/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe.sha512), [PGP ASC](https://downloads.apache.org/netbeans/netbeans-installers/19/Apache-NetBeans-19-bin-windows-x64.exe.asc))
+
+-Instalamos el IDE:
+
 
 
 
