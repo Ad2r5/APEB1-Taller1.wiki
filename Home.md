@@ -15,3 +15,6 @@ _-Descargamos el jdk. Link:https://download.oracle.com/java/17/latest/jdk-17_win
 ![aaa](https://github.com/Ad2r5/APEB1-Taller1/blob/main/aaa.jpg?raw=true)
 _-Finalizamos el proceso de instalación del lenguaje de programación de alto nivel_
 
+-Verificamos en la cmd
+
+
