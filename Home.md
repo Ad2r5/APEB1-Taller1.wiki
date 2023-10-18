@@ -17,4 +17,12 @@ _-Finalizamos el proceso de instalación del lenguaje de programación de alto n
 
 -Verificamos en la cmd
 
+![444](https://github.com/Ad2r5/APEB1-Taller1/blob/main/444.jpg?raw=true)
+
+## 2.INSTALCION DEL IDE(Integrate Develop Environment)
+
+-Abrimos el enlace del IDE:[https://netbeans.apache.org/download/index.htmlLinks to an external site.](https://netbeans.apache.org/download/index.html)
+
+
+
 
