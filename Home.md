@@ -5,7 +5,7 @@ _Asignatura: Introducción a la programación _
 
 _Nombre: Adrian Jair Valverde Tacuri_
 
-_1.INSTALACION DEL LENGUAJE DE PROGRAMACION DE ALTO NIVEL: JAVA_
+## _1.INSTALACION DEL LENGUAJE DE PROGRAMACION DE ALTO NIVEL: JAVA_
 
 _-Abrimos el enlace del jdk. Link: https://www.oracle.com/java/technologies/downloads/Links to an external site.](https://www.oracle.com/java/technologies/downloads/)_
 
@@ -37,6 +37,10 @@ _-Finalizamos el proceso de instalación del lenguaje de programación de alto n
 ![ddd0](https://github.com/Ad2r5/APEB1-Taller1/blob/main/ddd0.jpg?raw=true)
 
 -Procedemos abrir el programa y hacer el ejercicio:
+
+![ddd](https://github.com/Ad2r5/APEB1-Taller1/blob/main/ddd.jpg?raw=true)
+
+
 
 
 
