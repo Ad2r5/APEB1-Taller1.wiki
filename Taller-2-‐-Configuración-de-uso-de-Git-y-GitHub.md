@@ -9,4 +9,4 @@
 ## Configuracion de Git
 ![mail](https://github.com/Ad2r5/APEB1-Taller1/blob/main/mail.png?raw=true)
 Creacion y Carga del Proyecto 1
-
+![cap](https://github.com/Ad2r5/APEB1-Taller1/blob/main/Captura%20de%20pantalla%202023-10-24%20114423.png?raw=true)
