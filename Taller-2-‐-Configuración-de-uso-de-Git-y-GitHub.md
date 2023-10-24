@@ -1,5 +1,7 @@
-
-
+# Taller 2
+# Configuración, de Uso de Git y Github
+### Asignatura: Introducción A la programación
+### Nombre: Adrian Jair Valverde Tacuri
 
 ## Instalacion del Git
 ![a](https://github.com/Ad2r5/APEB1-Taller1/blob/main/a.png?raw=true)
