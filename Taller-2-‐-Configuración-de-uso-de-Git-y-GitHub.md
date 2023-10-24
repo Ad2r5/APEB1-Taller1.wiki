@@ -13,7 +13,7 @@ Creacion y Carga del Proyecto 1
 
 Usamos este comando para subir los archivos al repositorio
 ![cg](https://github.com/Ad2r5/APEB1-Taller1/blob/main/cg.png?raw=true)
-
+![p](https://github.com/Ad2r5/APEB1-Taller1/blob/main/profe.png?raw=true)
 Con el siguiente comando verificamos que ha cambiado y que se ah subido al repositorio
 ![cp](https://github.com/Ad2r5/APEB1-Taller1/blob/main/cp.png?raw=true)
 Este comando nos sirve para darle un comentario al git hub
@@ -128,3 +128,4 @@ Usuario iTC@MSI MINGW64 /c/Programacion/GIT HUB/APEB1-Taller1 (main) $
 
 ## Lo que nos pido del Hola Mundo_profe
 
+![p](https://github.com/Ad2r5/APEB1-Taller1/blob/main/profe.png?raw=true)
